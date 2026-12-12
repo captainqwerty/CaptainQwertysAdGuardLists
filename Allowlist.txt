@@ -26,6 +26,9 @@
 @@||dns.adguard.com^$important
 @@||dns-family.adguard.com^$important
 
+# Proxmox
+@@||proxmox.com^$important
+
 # ESET
 @@||eset.com^$important
 
