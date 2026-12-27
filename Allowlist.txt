@@ -352,3 +352,7 @@ ipinfo.io
 @@||calisa.co.uk^$important
 @@||coreconsultuk.com^$important
 @@||click.lta-tennis.com^$important
+
+## AI
+# Hugging Face
+@@||cdn.hf.co^$important
