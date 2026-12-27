@@ -284,6 +284,9 @@
 @@||nianticlabs.com^$important
 @@||pokemon.com^$important
 
+# Goose Goose Duck
+@@||gaggle.fun^$important
+
 # Tracker Network
 @@||thetrackernetwork.com^$important
 
